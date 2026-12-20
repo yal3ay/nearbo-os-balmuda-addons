@@ -19,15 +19,6 @@
       "size": 62167387,
       "sha256": "c497ba5fcfb8996144d8d95104dc479162cc0c4794d3612a79d09d81f59dff82",
       "url": "https://github.com/yal3ay/nearbo-os-balmuda-addons/releases/download/addons-20261116/Nearbo-Compat-20261119.zip"
-    },
-    {
-      "id": "balmuda",
-      "version": "20261116",
-      "versionCode": 20261116,
-      "file": "Balmuda-Apps-20261116.zip",
-      "size": 372668331,
-      "sha256": "df327f5861938c7a64f8731bc92df2e2e3490e13b1344ebb7762dc36b0d19471",
-      "url": "https://github.com/yal3ay/nearbo-os-balmuda-addons/releases/download/addons-20261116/Balmuda-Apps-20261116.zip"
     }
   ]
 }
